@@ -1,7 +1,27 @@
-# YOLO Project
+# 🚨⚠️ **Important Notice: Do NOT Fork This Branch!** ⚠️🚨
 
-Here is my project where I use YOLO neural network model for **Real-Time object detection**.
+Welcome to the **dev** branch. This branch is dedicated to active development and is **not** intended for forking or production use.
 
-## ⚖️  License
+---
 
-This project is licensed under **MIT license**. See the [LICENSE](LICENSE.txt) file for details.
+## ❌ Why You Should NOT Fork This Branch
+
+- ⚙️ **Unstable code:** This branch contains in-progress features and experiments that may break frequently.
+- 🔄 **Frequent changes:** The dev branch is constantly updated and rebased, making forks hard to maintain.
+- 🧹 **Clean master preferred:** Please fork the **master** branch for stable, production-ready code.
+- 🚫 **Avoid merge conflicts:** Forking dev can cause complex merge conflicts and confusion down the line.
+
+---
+
+## ✅ Recommended Actions
+
+- 👉 **Fork the `master` branch** instead for any development or production needs.
+- 📚 **Stay updated** by pulling the latest changes frequently.
+
+---
+
+Thank you for your understanding and cooperation! 🙏
+
+---
+
+*If you have any questions, please contact the maintainers.*
